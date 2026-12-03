@@ -1,6 +1,6 @@
 # ai-research
 
-本仓库维护具身智能研究报告及其持久状态。执行研究时先读 `.agents/skills/embodied-research/SKILL.md`，再读研究范围、报告模板和 `config/sources.yaml`。
+本仓库维护具身智能研究报告及其持久状态。执行研究时先读 `.agents/skills/embodied-research/SKILL.md`，再按其中的选稿标准和报告模板执行，并读取 `config/sources.yaml`。
 
 `ai-research` 与 `brain` 是独立仓库。调研报告、候选资料、证据清单、运行状态、研究技能和项目记录保存在本仓库；日常调研与收尾不自动写入 `brain/knowledge`、`brain/skills` 或 `brain/memory`，也不因此请求 brain 写入权限。只有用户明确选定需要沉淀的内容，才提炼消化后的结论或方法存入 brain，并引用对应调研。用户要求“保存到 ai-research”时，仅按本仓库归档。
 

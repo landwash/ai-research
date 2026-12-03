@@ -252,6 +252,197 @@
         }
       ],
       "report_id": "2026-11-19-130000-72c58c"
+    },
+    {
+      "id": "wasd",
+      "work_id": "arxiv:2612.02446",
+      "event_id": "v1",
+      "section": "research",
+      "title": "WASD: Writing Agents Steer Dreams",
+      "published_at": "2026-12-01",
+      "date_source": "https://arxiv.org/abs/2612.02446",
+      "change_summary": "首次论文：通过写入世界动作模型的想象未来连接慢速推理代理与高频策略，并报告仿真、消融和 Franka 真机失败恢复结果。",
+      "late_discovery": false,
+      "late_reason": "",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.02446",
+          "accessed_at": "2026-12-03T13:04:00+08:00",
+          "kind": "primary",
+          "evidence_level": "full_text",
+          "claims": [
+            {
+              "claim": "WASD-Zero 改写 WAM 想象未来，WASD-Tune 用引导轨迹后训练。",
+              "locator": "§4; §5.2–5.4"
+            },
+            {
+              "claim": "LIBERO-Recover 从 52.2%/42.7% 提升到 67.0%/61.4%，WASD-Tune 达 71.8%。",
+              "locator": "Abstract; Table 1"
+            },
+            {
+              "claim": "Franka 三任务 9/60 对 48/60，单任务 20 次。",
+              "locator": "§5.5; Table 6; Appendix E"
+            }
+          ]
+        }
+      ],
+      "report_id": "2026-12-03-125933-bf6d08"
+    },
+    {
+      "id": "relate2act",
+      "work_id": "arxiv:2612.02433",
+      "event_id": "v1",
+      "section": "research",
+      "title": "Relate2Act",
+      "published_at": "2026-12-01",
+      "date_source": "https://arxiv.org/abs/2612.02433",
+      "change_summary": "首次论文：显式预测活动命令、源物体和目标物体，报告长程操作、关系组合泛化和真机对照。",
+      "late_discovery": false,
+      "late_reason": "",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.02433",
+          "accessed_at": "2026-12-03T13:04:00+08:00",
+          "kind": "primary",
+          "evidence_level": "full_text",
+          "claims": [
+            {
+              "claim": "关系编码器跟踪阶段和对象，关系条件动作扩散解码器。",
+              "locator": "§4; Figure 2"
+            },
+            {
+              "claim": "全任务 78.9% 对 46.0%，新组合 47.4% 对 12.1%，真机 81.0% 对 70.0%。",
+              "locator": "Abstract; Table 1; Appendix D Table 7"
+            },
+            {
+              "claim": "关系编码错误先于多数重跑失败，方法依赖检测与持续点跟踪。",
+              "locator": "§7.5; §8"
+            }
+          ]
+        }
+      ],
+      "report_id": "2026-12-03-125933-bf6d08"
+    },
+    {
+      "id": "lira-bench",
+      "work_id": "arxiv:2612.02179",
+      "event_id": "v1",
+      "section": "research",
+      "title": "LiRA-Bench",
+      "published_at": "2026-12-01",
+      "date_source": "https://arxiv.org/abs/2612.02179",
+      "change_summary": "首次论文：将操作策略照明鲁棒性拆为 31 个单因素、9 个复合条件和匹配预算的增强收益评测。",
+      "late_discovery": false,
+      "late_reason": "",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.02179",
+          "accessed_at": "2026-12-03T13:04:00+08:00",
+          "kind": "primary",
+          "evidence_level": "full_text",
+          "claims": [
+            {
+              "claim": "覆盖 7 任务、31 单因素、9 复合条件和 3 严重度。",
+              "locator": "Abstract; §3"
+            },
+            {
+              "claim": "因素级增强收益可达 20.8 或 22.9 个百分点而总体分数近乎不变。",
+              "locator": "§4.4"
+            },
+            {
+              "claim": "PiPER 真机三任务每条件 30 次且扰动降低成功率。",
+              "locator": "§4.5; Table 3"
+            }
+          ]
+        }
+      ],
+      "report_id": "2026-12-03-125933-bf6d08"
+    },
+    {
+      "id": "roboescape",
+      "work_id": "github:fudancvl/roboescape",
+      "event_id": "paper-2612.02012-v1",
+      "section": "open_source",
+      "title": "RoboEscape",
+      "published_at": "2026-12-01",
+      "date_source": "https://arxiv.org/abs/2612.02012",
+      "change_summary": "首次论文与仓库公开：发布可验证多房间逃脱室、符号求解器、Isaac Sim 场景、评测 harness 和 560 次评分尝试。",
+      "late_discovery": false,
+      "late_reason": "",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.02012",
+          "accessed_at": "2026-12-03T13:04:00+08:00",
+          "kind": "primary",
+          "evidence_level": "full_text",
+          "claims": [
+            {
+              "claim": "生成并物理验证多房间逃脱室，11 个模型 560 次尝试，最高单房间 60%、多房间 18.8%。",
+              "locator": "Abstract; §3–§5"
+            }
+          ]
+        },
+        {
+          "url": "https://github.com/FudanCVL/roboescape",
+          "accessed_at": "2026-12-03T13:04:00+08:00",
+          "kind": "primary",
+          "evidence_level": "repository",
+          "claims": [
+            {
+              "claim": "公开关卡、生成器、求解器、场景、控制器、harness、脚本和尝试数据。",
+              "locator": "README Release; Evaluation"
+            },
+            {
+              "claim": "代码 Apache-2.0，关卡和尝试 CC BY 4.0，第三方资产保留原许可。",
+              "locator": "README License"
+            },
+            {
+              "claim": "运行条件为 Linux、Isaac Sim 5.1、Python 3.11 和 24 GB GPU 起步。",
+              "locator": "README Installation"
+            }
+          ]
+        }
+      ],
+      "report_id": "2026-12-03-125933-bf6d08"
+    },
+    {
+      "id": "nvidia-gtc-robotics",
+      "work_id": "org:nvidia/gtc-washington-robotics",
+      "event_id": "announcement-2026-12-01",
+      "section": "industry",
+      "title": "NVIDIA GTC Washington 机器人平台与安全边缘组件",
+      "published_at": "2026-12-01",
+      "date_source": "https://nvidianews.nvidia.com/news/nvidia-accelerates-us-leadership-with-infrastructure-across-energy-robotics-healthcare-and-quantum-research",
+      "change_summary": "NVIDIA 宣布 Isaac、Cosmos、Newton、Halos 和经 IEC 61508 符合性认证的 IGX Thor 组成开放机器人平台，并公布合作部署范围。",
+      "late_discovery": false,
+      "late_reason": "",
+      "sources": [
+        {
+          "url": "https://nvidianews.nvidia.com/news/nvidia-accelerates-us-leadership-with-infrastructure-across-energy-robotics-healthcare-and-quantum-research",
+          "accessed_at": "2026-12-03T13:04:30+08:00",
+          "kind": "primary",
+          "evidence_level": "official_announcement",
+          "claims": [
+            {
+              "claim": "12 月 1 日公告平台组件、合作方、IGX Thor 安全认证和医疗机器人合作。",
+              "locator": "Dateline; News Summary; Advancing Robotics for American Industry; Advancing Biomedical Research"
+            }
+          ]
+        },
+        {
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+          "accessed_at": "2026-12-03T13:04:30+08:00",
+          "kind": "primary",
+          "evidence_level": "official_announcement",
+          "claims": [
+            {
+              "claim": "官方博客称 GR00T 2 五次示范后某项任务达 95%，并称 Agile ONE SN 预计 2027 年初到达。",
+              "locator": "The NVIDIA Technologies Making It Possible"
+            }
+          ]
+        }
+      ],
+      "report_id": "2026-12-03-125933-bf6d08"
     }
   ]
 }
