@@ -1,0 +1,434 @@
+{
+  "schema_version": 1,
+  "report_id": "2026-12-11-110021-1422e3",
+  "started_at": "2026-12-11T11:00:21+08:00",
+  "base_checkpoint_sha256": "60d08b84b0c65e184744404e176a581256896dd149b59e05e20010c07575fc5a",
+  "window": {
+    "start": "2026-12-03T12:59:33+08:00",
+    "end": "2026-12-11T11:00:21+08:00",
+    "search_start": "2026-12-01T12:59:33+08:00"
+  },
+  "sections": {
+    "research": {
+      "status": "complete",
+      "note": "已核对 arXiv cs.RO 在覆盖窗口内的近期列表、候选摘要与四篇重点方法/评测论文全文，覆盖真机交互学习、人形世界动作模型、世界模型规划和触觉灵巧操作。"
+    },
+    "open_source": {
+      "status": "complete",
+      "note": "已核对 TouchWAM 论文、GitHub README 与许可证、Hugging Face 权重和数据子集元数据、公开数据规模、硬件条件和上游许可边界。"
+    },
+    "industry": {
+      "status": "complete",
+      "note": "已检查 NVIDIA 官方 RSS、12 月 7 日 NeurIPS 开放模型文章、Halos Safety Reasoner 模型卡和 Hugging Face 元数据，并核对了发布日期、许可证、人工复核和仿真验证口径。"
+    }
+  },
+  "search_log": [
+    {
+      "section": "research",
+      "query": "cat:cs.RO AND submittedDate:[202612030459 TO 202612120000] sorted by submission date",
+      "searched_at": "2026-12-11T11:01:40+08:00",
+      "status": "ok",
+      "urls": [
+        "https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+submittedDate%3A%5B202612030000+TO+202612120000%5D&start=0&max_results=200&sortBy=submittedDate&sortOrder=descending",
+        "https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+submittedDate%3A%5B202612030000+TO+202612080430%5D&start=0&max_results=300&sortBy=submittedDate&sortOrder=descending"
+      ],
+      "note": "用 arXiv 官方 API 完整扫描窗口内 cs.RO 近期标题与发布日期，补齐窗口起始日期。"
+    },
+    {
+      "section": "research",
+      "query": "robot manipulation VLA world action model real robot efficiency benchmark 2026-12-03 2026-12-11",
+      "searched_at": "2026-12-11T11:02:30+08:00",
+      "status": "ok",
+      "urls": [
+        "https://arxiv.org/html/2612.16126",
+        "https://arxiv.org/html/2612.16079",
+        "https://arxiv.org/html/2612.10741",
+        "https://arxiv.org/html/2612.09653"
+      ],
+      "note": "按真机闭环、强基线、试验次数、消融与部署成本精读重点候选全文。"
+    },
+    {
+      "section": "open_source",
+      "query": "TouchWAM code weights datasets license availability hardware",
+      "searched_at": "2026-12-11T11:03:40+08:00",
+      "status": "ok",
+      "urls": [
+        "https://arxiv.org/html/2612.09653",
+        "https://raw.githubusercontent.com/PhanesAI/TouchWAM/main/README.md",
+        "https://raw.githubusercontent.com/PhanesAI/TouchWAM/main/LICENSE",
+        "https://huggingface.co/api/models/PHANES-AI/TouchWAM-Pretrain",
+        "https://huggingface.co/api/datasets/PHANES-AI/TouchWAM-SharpaDex"
+      ],
+      "note": "分别核查代码、权重、公开数据子集、许可证、访问控制与运行硬件。"
+    },
+    {
+      "section": "industry",
+      "query": "NVIDIA official robotics physical AI open model release December 2026",
+      "searched_at": "2026-12-11T11:04:50+08:00",
+      "status": "ok",
+      "urls": [
+        "https://blogs.nvidia.com/feed/",
+        "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+        "https://huggingface.co/nvidia/Halos-Safety-Reasoner",
+        "https://huggingface.co/api/models/nvidia/Halos-Safety-Reasoner"
+      ],
+      "note": "用官方 RSS 定位窗口内事件，回到官方文章和模型卡核对发布、许可证、结果与限制。"
+    }
+  ],
+  "items": [
+    {
+      "id": "live-imitation",
+      "work_id": "arxiv:2612.16126",
+      "event_id": "v1",
+      "section": "research",
+      "title": "Live Imitation: Robot Learning in Minutes",
+      "published_at": "2026-12-10",
+      "date_source": "https://arxiv.org/abs/2612.16126",
+      "change_summary": "首次论文：从随机初始化开始，将策略训练与人工干预采集同步执行并在线切换最新权重，报告九个真机双臂任务的墙钟时间与基线比较。",
+      "late_discovery": false,
+      "late_reason": "",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.16126",
+          "accessed_at": "2026-12-11T11:02:30+08:00",
+          "kind": "primary",
+          "evidence_level": "full_text",
+          "claims": [
+            {
+              "claim": "策略梯度更新与干预采集并发，每次查询部署最新权重，可选中途更新。",
+              "locator": "§3; §4.2"
+            },
+            {
+              "claim": "九真机任务中七个在 17 至 40 分钟达到 88% 至 100%，两个难任务一小时内达到 63% 至 69%。",
+              "locator": "Abstract; §4.1; §4.3"
+            },
+            {
+              "claim": "相同在线学习时间下高 12 至 25 个百分点，并与基线共享机器人、GPU 和评测设置。",
+              "locator": "§4.2–4.3; Table 2"
+            },
+            {
+              "claim": "每个成功率基于 16 次评测；单一机器人平台与操作设置构成证据边界。",
+              "locator": "§4.2; §4.1"
+            }
+          ]
+        },
+        {
+          "url": "https://arxiv.org/abs/2612.16126",
+          "accessed_at": "2026-12-11T11:02:30+08:00",
+          "kind": "primary",
+          "evidence_level": "abstract",
+          "claims": [
+            {
+              "claim": "arXiv 提交日期为 2026-12-10。",
+              "locator": "Submission history v1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "we-dream",
+      "work_id": "arxiv:2612.10741",
+      "event_id": "v1",
+      "section": "research",
+      "title": "WE-Dream",
+      "published_at": "2026-12-07",
+      "date_source": "https://arxiv.org/abs/2612.10741",
+      "change_summary": "首次论文：用最高 1 万小时人类第一视角视频的 latent action 预训练 16B 人形世界动作模型，并报告单一 G1 策略的新条件与新技能组合泛化。",
+      "late_discovery": false,
+      "late_reason": "",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.10741",
+          "accessed_at": "2026-12-11T11:02:45+08:00",
+          "kind": "primary",
+          "evidence_level": "full_text",
+          "claims": [
+            {
+              "claim": "latent action 预训练、共享 DiT 和 routed attention 支持动作专用推理。",
+              "locator": "§III-B; §III-C–E"
+            },
+            {
+              "claim": "九个 G1 家庭任务总体 90.0%，Cosmos3 为 47.8%，Ψ0 为 45.6%，每任务十次。",
+              "locator": "Table I; §IV-A"
+            },
+            {
+              "claim": "L1 与 L2 分别比最强外部基线高 51.7 和 65.0 个百分点，分别评测 60 和 40 次。",
+              "locator": "§IV-A; §IV-E"
+            },
+            {
+              "claim": "单张 RTX 5090 上约 260 ms 动作推理，较联合模式快 2.9 倍并维持 30 Hz。",
+              "locator": "§IV-F; Appendix B-B3"
+            },
+            {
+              "claim": "结论限于 Dex3-1 人形和当前房间评测，真实数据与评测规模受资源限制。",
+              "locator": "§V Conclusion"
+            }
+          ]
+        },
+        {
+          "url": "https://yuewangwe.github.io/WE-Dream/",
+          "accessed_at": "2026-12-11T11:02:55+08:00",
+          "kind": "primary",
+          "evidence_level": "repository",
+          "claims": [
+            {
+              "claim": "项目页提供代码、模型和数据入口，并列出 ID、L1、L2 真机结果。",
+              "locator": "Header links; TL;DR; REAL-WORLD EVALUATION"
+            }
+          ]
+        },
+        {
+          "url": "https://arxiv.org/abs/2612.10741",
+          "accessed_at": "2026-12-11T11:02:55+08:00",
+          "kind": "primary",
+          "evidence_level": "abstract",
+          "claims": [
+            {
+              "claim": "arXiv 提交日期为 2026-12-07，资源标注为研究用途。",
+              "locator": "Submission history v1; Abstract"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exflow",
+      "work_id": "arxiv:2612.16079",
+      "event_id": "v1",
+      "section": "research",
+      "title": "ExFlow",
+      "published_at": "2026-12-10",
+      "date_source": "https://arxiv.org/abs/2612.16079",
+      "change_summary": "首次论文：用 rollout-grounded 可执行计划和目标条件 Flow 替代冻结世界模型上的迭代动作搜索，并在 LeWM、DINO-WM、JEPA-WM 上报告成功率和推理时间。",
+      "late_discovery": false,
+      "late_reason": "",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.16079",
+          "accessed_at": "2026-12-11T11:02:40+08:00",
+          "kind": "primary",
+          "evidence_level": "full_text",
+          "claims": [
+            {
+              "claim": "第一阶段训练可执行计划接口，第二阶段用完整候选 rollout 训练目标条件 Flow。",
+              "locator": "§3; Figure 1"
+            },
+            {
+              "claim": "五个 LeWM 任务平均成功率 98.37%，每个任务均领先比较方法。",
+              "locator": "§4.1; §4.4; Figure 7"
+            },
+            {
+              "claim": "四个任务为 15.5 至 18.4 ms/案例，相对 LeWM+CEM 快 61.8 至 84.0 倍。",
+              "locator": "§4.7; Figure 7"
+            },
+            {
+              "claim": "跨 DINO-WM 和 JEPA-WM 取得成功率与延迟收益，证据仍为仿真控制任务。",
+              "locator": "§4.8; Tables 3–4"
+            }
+          ]
+        },
+        {
+          "url": "https://arxiv.org/abs/2612.16079",
+          "accessed_at": "2026-12-11T11:02:40+08:00",
+          "kind": "primary",
+          "evidence_level": "abstract",
+          "claims": [
+            {
+              "claim": "arXiv 提交日期为 2026-12-10。",
+              "locator": "Submission history v1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "touchwam",
+      "work_id": "github:phanesai/touchwam",
+      "event_id": "paper-2612.09653-v1",
+      "section": "open_source",
+      "title": "TouchWAM",
+      "published_at": "2026-12-06",
+      "date_source": "https://arxiv.org/abs/2612.09653",
+      "change_summary": "首次论文与仓库公开：发布统一触觉、手部和机械臂动作格式的触觉灵巧世界动作模型，以及 Apache-2.0 代码、权重和带上游许可的公开数据子集。",
+      "late_discovery": false,
+      "late_reason": "",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.09653",
+          "accessed_at": "2026-12-11T11:03:20+08:00",
+          "kind": "primary",
+          "evidence_level": "full_text",
+          "claims": [
+            {
+              "claim": "统一 67 个触觉区域、手部槽位和机械臂动作帧，构建 8,048 小时训练语料。",
+              "locator": "§2; §3.1"
+            },
+            {
+              "claim": "四个仿真基准和十个真机任务报告结果，真机平均 60.1% 对 OpenWAM 45.8%。",
+              "locator": "Abstract; §5; Table 10"
+            },
+            {
+              "claim": "真机每方法 520 次试验、六方法共 3,120 次；去触觉和遮指尖均有性能下降。",
+              "locator": "§5 Real-robot evaluation protocol; Table 10; §5 ablations"
+            },
+            {
+              "claim": "公开预训练数据子集为 1,106 小时，保留各上游数据许可。",
+              "locator": "§5 release paragraph; Appendix dataset list"
+            }
+          ]
+        },
+        {
+          "url": "https://raw.githubusercontent.com/PhanesAI/TouchWAM/main/README.md",
+          "accessed_at": "2026-12-11T11:03:30+08:00",
+          "kind": "primary",
+          "evidence_level": "repository",
+          "claims": [
+            {
+              "claim": "仓库列出训练、部署、评测和十个公开数据子集；BF16 推理至少 24 GB，训练配方为八张 80 GB GPU。",
+              "locator": "Pretrained Models & Datasets; Hardware Requirements"
+            },
+            {
+              "claim": "代码为 Apache-2.0，第三方组件和上游数据保留各自许可。",
+              "locator": "License"
+            }
+          ]
+        },
+        {
+          "url": "https://raw.githubusercontent.com/PhanesAI/TouchWAM/main/LICENSE",
+          "accessed_at": "2026-12-11T11:03:35+08:00",
+          "kind": "primary",
+          "evidence_level": "repository",
+          "claims": [
+            {
+              "claim": "仓库许可证原文为 Apache License 2.0。",
+              "locator": "Title; Appendix"
+            }
+          ]
+        },
+        {
+          "url": "https://huggingface.co/api/models/PHANES-AI/TouchWAM-Pretrain",
+          "accessed_at": "2026-12-11T11:03:40+08:00",
+          "kind": "primary",
+          "evidence_level": "data_card",
+          "claims": [
+            {
+              "claim": "预训练权重为 Apache-2.0、非 gated 且非 private，模型文件可直接访问。",
+              "locator": "tags; cardData.license; gated; files"
+            }
+          ]
+        },
+        {
+          "url": "https://huggingface.co/api/datasets/PHANES-AI/TouchWAM-SharpaDex",
+          "accessed_at": "2026-12-11T11:03:40+08:00",
+          "kind": "primary",
+          "evidence_level": "data_card",
+          "claims": [
+            {
+              "claim": "SharpaDex 数据子集非 gated，许可证为 CC BY-NC 4.0。",
+              "locator": "tags; gated; private"
+            }
+          ]
+        },
+        {
+          "url": "https://arxiv.org/abs/2612.09653",
+          "accessed_at": "2026-12-11T11:03:40+08:00",
+          "kind": "primary",
+          "evidence_level": "abstract",
+          "claims": [
+            {
+              "claim": "arXiv 提交日期为 2026-12-06。",
+              "locator": "Submission history v1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "halos-safety-reasoner",
+      "work_id": "org:nvidia/halos-safety-reasoner",
+      "event_id": "release-2026-12-07",
+      "section": "industry",
+      "title": "NVIDIA Halos Safety Reasoner",
+      "published_at": "2026-12-07",
+      "date_source": "https://huggingface.co/nvidia/Halos-Safety-Reasoner",
+      "change_summary": "NVIDIA 公开发布用于闭环驾驶仿真事后事件复核的 9.4B 视觉语言模型，并公布权重、许可证、人工复核和探索性验证结果。",
+      "late_discovery": false,
+      "late_reason": "",
+      "sources": [
+        {
+          "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+          "accessed_at": "2026-12-11T11:04:40+08:00",
+          "kind": "primary",
+          "evidence_level": "official_announcement",
+          "claims": [
+            {
+              "claim": "12 月 7 日文章把 Halos SAFE 列入开放物理 AI 工具，并说明 Cosmos、Alpamayo 与 Halos 的开放状态。",
+              "locator": "December 7, 2026; NVIDIA Models and Tools Bring Autonomy to the Real World"
+            }
+          ]
+        },
+        {
+          "url": "https://huggingface.co/nvidia/Halos-Safety-Reasoner",
+          "accessed_at": "2026-12-11T11:04:45+08:00",
+          "kind": "primary",
+          "evidence_level": "data_card",
+          "claims": [
+            {
+              "claim": "模型用于仿真结束后审查碰撞与驶离道路，输出 verdict、证据摘要和观测引用。",
+              "locator": "Model overview; Use Case"
+            },
+            {
+              "claim": "758 个 rollout 的人工复核中召回 85.8%、精度 70.4%、F1 77.3%；仿真器 F1 为 73.7%。",
+              "locator": "Human review of 758 simulated rollouts"
+            },
+            {
+              "claim": "740 份有效摘要与人工 verdict 一致率 78.9%，模型解释可能和结论不一致。",
+              "locator": "Written summaries; Limitations"
+            },
+            {
+              "claim": "7,381 个探索性闭环案例的 75.43% macro-F1 以自动标签为参照。",
+              "locator": "Closed-loop validation; Limitations"
+            }
+          ]
+        },
+        {
+          "url": "https://huggingface.co/api/models/nvidia/Halos-Safety-Reasoner",
+          "accessed_at": "2026-12-11T11:04:50+08:00",
+          "kind": "primary",
+          "evidence_level": "data_card",
+          "claims": [
+            {
+              "claim": "模型非 gated、非 private，权重许可证为 OpenMDW-1.1。",
+              "locator": "tags; cardData.license; gated; private"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "title": "BodyHarness",
+      "url": "https://arxiv.org/abs/2612.16041",
+      "reason": "观察。摘要报告 96.7% 仿真和 85% 真机成功率及 100 A800 GPU-hours，但未给出真机任务数、每任务试验次数、基线集合与波动；补充完整真机协议或独立复现后复审。"
+    },
+    {
+      "title": "HumanoidDojo",
+      "url": "https://arxiv.org/abs/2612.11989",
+      "reason": "观察。40 个仿真任务、灵巧与触觉设置及四个真机任务补足了人形长程评测，但摘要未给真机样本量、失败定义和基线数值；等评测表与公开资源核查完成后再评。"
+    },
+    {
+      "title": "RoboCommons",
+      "url": "https://arxiv.org/abs/2612.12064",
+      "reason": "观察。开放式语言驱动评测、300 多个生成任务和 35,000 个 episode 有较高复用价值，但本轮摘要未提供仓库可运行状态、任务数据许可和维护证据；补齐资源核查后复审。"
+    },
+    {
+      "title": "Alpamayo 2 Edge for Robotics",
+      "url": "https://huggingface.co/nvidia/Alpamayo2-Edge-Robotics",
+      "reason": "不收录。模型卡标明 Hugging Face 权重于 2026-12-01 发布，早于本期覆盖窗口；12 月 7 日官方文章是对已开放模型的综述，不另算新发布事件。"
+    }
+  ],
+  "completed_at": "2026-12-11T11:06:28+08:00",
+  "report_sha256": "f2752c4d5b5acd650b9cebd90ba7badcab2263a5ba62c69c3ebe9dd3b393eb04"
+}
