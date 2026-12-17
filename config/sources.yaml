@@ -4,23 +4,47 @@
   "overlap_days": 2,
   "sections": ["research", "open_source", "industry"],
   "sources": [
-    {"id": "arxiv", "sections": ["research"], "url": "https://arxiv.org/list/cs.RO/recent", "focus": "VLA、操作、强化学习、世界模型；补充 cs.AI/cs.CV/cs.LG 开放检索"},
+    {"id": "arxiv-robotics", "sections": ["research"], "url": "https://arxiv.org/list/cs.RO/recent", "focus": "VLA、操作、强化学习、世界模型；补充 cs.AI、cs.CV、cs.LG"},
+    {"id": "arxiv-language", "sections": ["research"], "url": "https://arxiv.org/list/cs.CL/recent", "focus": "LLM、推理、训练与后训练、Agent、评测；补充 cs.LG、cs.AI、cs.DC"},
     {"id": "openreview", "sections": ["research"], "url": "https://openreview.net/", "focus": "CoRL、RSS、ICRA、ICLR、NeurIPS 论文与修订"},
-    {"id": "physical-intelligence", "sections": ["research", "open_source"], "url": "https://www.physicalintelligence.company/blog", "focus": "通用机器人策略、真机评测"},
     {"id": "openpi", "sections": ["open_source"], "url": "https://github.com/Physical-Intelligence/openpi", "focus": "版本、权重、训练与推理接口"},
     {"id": "lerobot", "sections": ["open_source"], "url": "https://github.com/huggingface/lerobot/releases", "focus": "训练框架、数据格式与机器人接入"},
     {"id": "huggingface", "sections": ["open_source"], "url": "https://huggingface.co/datasets?task_categories=task_categories:robotics", "focus": "发布者数据卡、许可证、版本与下载可用性"},
-    {"id": "nvidia", "sections": ["research", "open_source", "industry"], "url": "https://developer.nvidia.com/blog/", "focus": "GR00T、Isaac、Cosmos 与仿真基础设施"},
-    {"id": "deepmind", "sections": ["research", "industry"], "url": "https://deepmind.google/blog/", "focus": "机器人、世界模型与多模态模型"},
     {"id": "openai", "sections": ["industry"], "url": "https://openai.com/news/", "focus": "模型、Agent 与研究基础设施"},
     {"id": "anthropic", "sections": ["industry"], "url": "https://www.anthropic.com/news", "focus": "模型、Agent 和工具接口"},
     {"id": "microsoft", "sections": ["industry"], "url": "https://microsoft.ai/", "focus": "模型与工程 Agent"}
+  ],
+  "blog_sources": [
+    {"id": "physical-intelligence", "url": "https://www.pi.website/research", "track": "physical_ai", "focus": "通用机器人策略、真机后训练、数据与部署"},
+    {"id": "nvidia-srl", "url": "https://research.nvidia.com/labs/srl/tag/robotics/", "track": "physical_ai", "focus": "机器人研究报告、实验与部署案例"},
+    {"id": "nvidia-technical-blog", "url": "https://developer.nvidia.com/blog/", "track": "both", "focus": "Isaac、Cosmos、仿真与合成数据、推理基础设施"},
+    {"id": "deepmind", "url": "https://deepmind.google/blog/", "track": "both", "focus": "Gemini、机器人、多模态模型与世界模型"},
+    {"id": "flexion", "url": "https://flexion.ai/news", "track": "physical_ai", "focus": "全身控制、仿真到真机、规模化后训练"},
+    {"id": "lerobot-articles", "url": "https://huggingface.co/lerobot", "track": "physical_ai", "focus": "LeRobot 官方组织的文章、数据采集和部署，结合 Hugging Face Blog 按作者检索"},
+    {"id": "openai-research", "url": "https://openai.com/research/", "track": "llm", "focus": "模型能力、训练方法、推理、Agent 和评测"},
+    {"id": "anthropic-research", "url": "https://www.anthropic.com/research", "track": "llm", "focus": "模型分析、推理行为和评测"},
+    {"id": "anthropic-engineering", "url": "https://www.anthropic.com/engineering", "track": "llm", "focus": "Agent、工具调用、上下文工程与评测实践"},
+    {"id": "huggingface-blog", "url": "https://huggingface.co/blog", "track": "both", "focus": "开放模型、训练和推理复现、机器人框架与数据"},
+    {"id": "vllm-blog", "url": "https://vllm.ai/blog", "track": "llm", "focus": "推理吞吐、延迟、显存、量化与服务工程"},
+    {"id": "qwen-blog", "url": "https://qwen.ai/blog", "fallback_url": "https://huggingface.co/Qwen", "track": "llm", "focus": "开放权重、技术报告、模型卡与评测"},
+    {"id": "lixin-xu", "url": "https://davidlxu.github.io/year-archive/", "track": "both", "discovery_only": true, "focus": "具身、强化学习与 LLM 的个人研究笔记"},
+    {"id": "one-n-robotics", "url": "https://1nrobotics.com/blog.html", "track": "physical_ai", "discovery_only": true, "focus": "实施案例、控制、世界动作模型和数据流程分析"},
+    {"id": "matt-strong-digest", "url": "https://peasant98.github.io/digest/", "track": "physical_ai", "discovery_only": true, "focus": "按日分主题的机器人论文索引，辅助发现漏检"}
+  ],
+  "community_sources": [
+    {"id": "x", "url": "https://x.com/search", "focus": "按日期搜物理 AI 与 LLM，再用公开索引和作者链接找原帖"},
+    {"id": "reddit-robotics", "url": "https://www.reddit.com/r/robotics/top/?t=week", "focus": "近期讨论、实作与复现，逐帖核对日期"},
+    {"id": "reddit-localllama", "url": "https://www.reddit.com/r/LocalLLaMA/top/?t=week", "focus": "开放 LLM 的本地部署、量化、模型表现和复现讨论"},
+    {"id": "ros-discourse", "url": "https://discourse.openrobotics.org/latest", "focus": "部署、控制、数据接口和机器人软件工程讨论"}
   ],
   "open_search": [
     "vision language action robot manipulation {start} {end}",
     "robot reinforcement learning world model sim2real {start} {end}",
     "robotics open source dataset release {start} {end}",
     "具身智能 视觉语言动作 世界模型 开源 数据集 {start} {end}",
-    "AI model agent release official {start} {end}"
+    "physical AI industrial robotics simulation synthetic data deployment {start} {end}",
+    "LLM training post-training reasoning tool use agents reproducible evaluation {start} {end}",
+    "LLM inference serving latency quantization open weights {start} {end}",
+    "开源大模型 后训练 推理优化 Agent 评测 {start} {end}"
   ]
 }

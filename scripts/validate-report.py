@@ -24,10 +24,11 @@ import uuid
 
 TZ = timezone(timedelta(hours=8))
 SECTIONS = {
-    "research": "具身学术研究",
+    "research": "学术研究",
     "open_source": "开源项目与数据集",
     "industry": "AI 行业重要动态",
 }
+LEGACY_RESEARCH_HEADING = "具身学术研究"
 INITIAL = dict(schema_version=1, timezone="Asia/Shanghai", covered_until=None,
                completed_at=None, last_report_id=None, reports=[])
 EMPTY_INDEX = dict(schema_version=1, items=[])
@@ -117,10 +118,16 @@ def validate_manifest(m, body):
     require(end <= stamp(now()), "coverage ends in the future")
     require(set(m["sections"]) == set(SECTIONS), "all three sections are required")
     require(isinstance(m["items"], list), "items must be a list")
+    headings = list(re.finditer(r"^## ([^\r\n]+)", body, flags=re.MULTILINE))
+    section_positions = {}
     for section, heading in SECTIONS.items():
         require(m["sections"][section]["status"] == "complete", f"incomplete search: {section}")
         require(m["sections"][section]["note"].strip(), f"missing coverage note: {section}")
-        require(body.count("## " + heading) == 1, f"missing/duplicate section: {heading}")
+        # Archived reports keep their original title and content hash.
+        accepted = (heading, LEGACY_RESEARCH_HEADING) if section == "research" else (heading,)
+        matches = [match for match in headings if match[1].rstrip() in accepted]
+        require(len(matches) == 1, f"missing/duplicate section: {heading}")
+        section_positions[section] = matches[0].start()
         require(any(s["section"] == section and s["status"] == "ok" for s in m["search_log"]),
                 f"no successful search recorded: {section}")
     for s in m["search_log"]:
@@ -150,8 +157,9 @@ def validate_manifest(m, body):
         require(section in SECTIONS, "invalid item section")
         marker = "<!-- item:" + item_id + " -->"
         offset = body.index(marker)
-        headings = [(body.index("## " + title), slug) for slug, title in SECTIONS.items()]
-        require(max((p, slug) for p, slug in headings if p < offset)[1] == section,
+        enclosing = max(((pos, slug) for slug, pos in section_positions.items() if pos < offset),
+                        default=(-1, None))
+        require(enclosing[1] == section,
                 f"item in wrong section: {item_id}")
         item_body = re.split(r"<!-- item:|\n## ", body[offset + len(marker):], maxsplit=1)[0]
         require(len(item_body.strip()) >= 80, f"item lacks readable analysis: {item_id}")

@@ -778,6 +778,334 @@
         }
       ],
       "report_id": "2026-12-11-110021-1422e3"
+    },
+    {
+      "id": "pi1",
+      "work_id": "org:physical-intelligence/pi1",
+      "event_id": "technical-report-2026-12-16",
+      "section": "research",
+      "title": "π₁ Action-native pre-training",
+      "published_at": "2026-12-16",
+      "date_source": "https://www.pi.website/blog/pi1",
+      "change_summary": "发布动作原生预训练技术报告和大规模真机评测。",
+      "late_discovery": false,
+      "late_reason": "",
+      "sources": [
+        {
+          "url": "https://www.pi.website/blog/pi1",
+          "accessed_at": "2026-12-17T13:11:35+08:00",
+          "kind": "primary",
+          "evidence_level": "official_announcement",
+          "claims": [
+            {
+              "claim": "发布于 12 月 16 日。全部参评模型合计 300 多条指令、超一万回合和 600 小时评估。",
+              "locator": "Published；评测概述"
+            }
+          ]
+        },
+        {
+          "url": "https://www.pi.website/download/pi1.pdf#page=1",
+          "accessed_at": "2026-12-17T13:11:35+08:00",
+          "kind": "primary",
+          "evidence_level": "full_text",
+          "claims": [
+            {
+              "claim": "联合训练连续动作与视觉语言等模态，π₁ 相对 π₀.₇ 约从 10 增至 30 次成功/小时，50% 进展跨度约从 0.5 增至 7 分钟。",
+              "locator": "摘要、图 1"
+            }
+          ]
+        }
+      ],
+      "report_id": "2026-12-17-130500-5e7d46"
+    },
+    {
+      "id": "extra",
+      "work_id": "arxiv:2612.24864",
+      "event_id": "v1",
+      "section": "research",
+      "title": "ExTra: Camera is All You Need",
+      "published_at": "2026-12-15T16:49:49Z",
+      "date_source": "https://arxiv.org/html/2612.24864v1",
+      "change_summary": "首次报告柔顺位置控制下的 VLA 运动分解与力矩估计残差。",
+      "late_discovery": false,
+      "late_reason": "",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.24864v1",
+          "accessed_at": "2026-12-17T13:11:35+08:00",
+          "kind": "primary",
+          "evidence_level": "full_text",
+          "claims": [
+            {
+              "claim": "KUKA 四任务中 π₀.₅ 为 32/80 对 68/80，UR5e 两任务为 17/40 对 33/40。",
+              "locator": "表 1"
+            },
+            {
+              "claim": "同一基础模型比较估计与测量力矩，三项单臂任务分别 83.3% 和 78.3%。未评估新任务或单残差跨机器人迁移。",
+              "locator": "表 4、局限"
+            }
+          ]
+        }
+      ],
+      "report_id": "2026-12-17-130500-5e7d46"
+    },
+    {
+      "id": "under-pressure",
+      "work_id": "arxiv:2612.24602",
+      "event_id": "v1",
+      "section": "research",
+      "title": "Under Pressure: Learned rewards in real-world robot RL",
+      "published_at": "2026-12-15T14:51:22Z",
+      "date_source": "https://arxiv.org/html/2612.24602v1",
+      "change_summary": "首次公布三个真机任务的进度奖励压力扫描及离线筛选对照。",
+      "late_discovery": false,
+      "late_reason": "",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.24602v1",
+          "accessed_at": "2026-12-17T13:11:35+08:00",
+          "kind": "primary",
+          "evidence_level": "full_text",
+          "claims": [
+            {
+              "claim": "三个任务可接受网格上界为 3、0.5、0.3，对应到达参考表现的中位时间下降约 31%、32%、17%。离线规则留住 10 个可接受设置，并保留 3 个在线不达标设置。",
+              "locator": "§4，图 4–5"
+            },
+            {
+              "claim": "特权奖励诊断展示广泛、部分与按指标恢复的区别，按三个配对运行报告波动。",
+              "locator": "图 6"
+            }
+          ]
+        }
+      ],
+      "report_id": "2026-12-17-130500-5e7d46"
+    },
+    {
+      "id": "trial",
+      "work_id": "arxiv:2612.23508",
+      "event_id": "v1",
+      "section": "research",
+      "title": "TRIAL: Training LLM agents to recover from tool-response interruptions",
+      "published_at": "2026-12-15T00:49:13Z",
+      "date_source": "https://arxiv.org/html/2612.23508v1",
+      "change_summary": "首次公布从共享故障历史采样恢复后缀的后训练方法及跨三个模型规模的对照。",
+      "late_discovery": false,
+      "late_reason": "",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.23508v1",
+          "accessed_at": "2026-12-17T13:11:35+08:00",
+          "kind": "primary",
+          "evidence_level": "full_text",
+          "claims": [
+            {
+              "claim": "固定每题 rollout 数，TRIAL 混合干净与受扰动轨迹，GRPO 使用干净轨迹，均关闭 thinking，使用 seed 42。",
+              "locator": "§3、§4.1"
+            },
+            {
+              "claim": "4B 五指标平均 49.0% 至 52.3%，ToolMaze 扰动后任务完成率 19.6% 至 25.9%。",
+              "locator": "表 2"
+            }
+          ]
+        }
+      ],
+      "report_id": "2026-12-17-130500-5e7d46"
+    },
+    {
+      "id": "falselead",
+      "work_id": "arxiv:2612.23467",
+      "event_id": "v1",
+      "section": "research",
+      "title": "FalseLead: Auditing Research Records for Reliable AI Self-Improvement",
+      "published_at": "2026-12-14T23:55:22Z",
+      "date_source": "https://arxiv.org/html/2612.23467v1",
+      "change_summary": "发布基于真实训练项目记录的 33 项审计基准及多次审计覆盖。",
+      "late_discovery": false,
+      "late_reason": "",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.23467v1",
+          "accessed_at": "2026-12-17T13:11:35+08:00",
+          "kind": "primary",
+          "evidence_level": "full_text",
+          "claims": [
+            {
+              "claim": "六组主要受测设置中，Opus 单轮均值 38.9%，同系统三轮并集 53.7%，六组共 18 轮并集 84.6%。",
+              "locator": "§3、表 3 与图 6"
+            },
+            {
+              "claim": "裁判换为 Astra 后 Opus 召回约 39.0%。Astra 对 Fable 的领先对参考问题来源敏感。",
+              "locator": "§4.3、附录 E"
+            }
+          ]
+        }
+      ],
+      "report_id": "2026-12-17-130500-5e7d46"
+    },
+    {
+      "id": "tokenizers-v1",
+      "work_id": "github:huggingface/tokenizers",
+      "event_id": "v1.0.0",
+      "section": "open_source",
+      "title": "Hugging Face Tokenizers v1.0.0",
+      "published_at": "2026-12-16",
+      "date_source": "https://huggingface.co/blog/tokenizers-v1-release",
+      "change_summary": "发布 v1.0.0、通用 Python 包、基准与编码抽检结果。Git 标签和部分平台构建已于 12 月 15 日出现，发布文章和多平台构建记录为 12 月 16 日。",
+      "late_discovery": false,
+      "late_reason": "",
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/tokenizers-v1-release",
+          "accessed_at": "2026-12-17T13:11:35+08:00",
+          "kind": "primary",
+          "evidence_level": "official_announcement",
+          "claims": [
+            {
+              "claim": "12 月 16 日发布文章。公布 CPU 编解码组件基准和 99.99% token ID 一致抽检，定位少量 BERT 类型差异。",
+              "locator": "发布日期、Faster、Correct 与附录"
+            }
+          ]
+        },
+        {
+          "url": "https://github.com/huggingface/tokenizers/releases/tag/v1.0.0",
+          "accessed_at": "2026-12-17T13:11:35+08:00",
+          "kind": "primary",
+          "evidence_level": "repository",
+          "claims": [
+            {
+              "claim": "核查标签和源代码发布。",
+              "locator": "Release v1.0.0"
+            }
+          ]
+        },
+        {
+          "url": "https://pypi.org/project/tokenizers/1.0.0/",
+          "accessed_at": "2026-12-17T13:11:35+08:00",
+          "kind": "primary",
+          "evidence_level": "repository",
+          "claims": [
+            {
+              "claim": "核查 1.0.0 安装包和 API。",
+              "locator": "Project description 与下载入口"
+            }
+          ]
+        },
+        {
+          "url": "https://github.com/huggingface/tokenizers/blob/v1.0.0/LICENSE",
+          "accessed_at": "2026-12-17T13:11:35+08:00",
+          "kind": "primary",
+          "evidence_level": "repository",
+          "claims": [
+            {
+              "claim": "v1.0.0 标签许可 Apache-2.0。",
+              "locator": "LICENSE"
+            }
+          ]
+        }
+      ],
+      "report_id": "2026-12-17-130500-5e7d46"
+    },
+    {
+      "id": "vllm-kimi-mi355x",
+      "work_id": "github:vllm-project/vllm",
+      "event_id": "kimi-k31-pro-mi355x-di-2026-12-16",
+      "section": "open_source",
+      "title": "vLLM Kimi K3.1 Pro MI355X multi-node recipe",
+      "published_at": "2026-12-16",
+      "date_source": "https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x",
+      "change_summary": "首次公布同型号单节点对照的多节点配方与 AgentX 日志。",
+      "late_discovery": false,
+      "late_reason": "",
+      "sources": [
+        {
+          "url": "https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x",
+          "accessed_at": "2026-12-17T13:11:35+08:00",
+          "kind": "primary",
+          "evidence_level": "full_text",
+          "claims": [
+            {
+              "claim": "相对单节点每 GPU 吞吐提升 21.9%–48.4%，明确并发点、单次运行、合成接受率、缓存 token 和时价口径。",
+              "locator": "图 1、表 1、Reproducibility、Benchmark scope"
+            }
+          ]
+        },
+        {
+          "url": "https://github.com/vllm-project/vllm/blob/main/recipes/models/moonshotai/Kimi-K3.1-Pro.yaml",
+          "accessed_at": "2026-12-17T13:11:35+08:00",
+          "kind": "primary",
+          "evidence_level": "repository",
+          "claims": [
+            {
+              "claim": "公开 MI355X 部署配置入口。",
+              "locator": "配方文件"
+            }
+          ]
+        },
+        {
+          "url": "https://github.com/SemiAnalysisAI/InferenceX/pull/5313",
+          "accessed_at": "2026-12-17T13:11:35+08:00",
+          "kind": "primary",
+          "evidence_level": "repository",
+          "claims": [
+            {
+              "claim": "公开 AgentX 多节点配置与结果记录。",
+              "locator": "PR #5313"
+            }
+          ]
+        },
+        {
+          "url": "https://github.com/vllm-project/vllm/blob/main/LICENSE",
+          "accessed_at": "2026-12-17T13:11:35+08:00",
+          "kind": "primary",
+          "evidence_level": "repository",
+          "claims": [
+            {
+              "claim": "vLLM 框架许可为 Apache-2.0。",
+              "locator": "LICENSE"
+            }
+          ]
+        },
+        {
+          "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+          "accessed_at": "2026-12-17T13:11:35+08:00",
+          "kind": "primary",
+          "evidence_level": "data_card",
+          "claims": [
+            {
+              "claim": "权重许可标注 kimi-k3.1-pro。",
+              "locator": "License metadata"
+            }
+          ]
+        }
+      ],
+      "report_id": "2026-12-17-130500-5e7d46"
+    },
+    {
+      "id": "gpt63-astra",
+      "work_id": "org:openai/gpt-6.3-astra",
+      "event_id": "launch-2026-12-11",
+      "section": "industry",
+      "title": "OpenAI GPT-6.3 Astra",
+      "published_at": "2026-12-11",
+      "date_source": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "change_summary": "发布 GPT-6.3 Astra，音视频理解进入开发 API，并公布 persistent 模式。",
+      "late_discovery": false,
+      "late_reason": "",
+      "sources": [
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "accessed_at": "2026-12-17T13:11:35+08:00",
+          "kind": "primary",
+          "evidence_level": "official_announcement",
+          "claims": [
+            {
+              "claim": "核对推出范围、音视频 Responses / Agents API 与 API 标准价格。每题最多 24 小时的内部数学评测为 78.5%，max effort 为 67.3%。",
+              "locator": "Availability、Persistent mode"
+            }
+          ]
+        }
+      ],
+      "report_id": "2026-12-17-130500-5e7d46"
     }
   ]
 }

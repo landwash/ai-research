@@ -1,0 +1,847 @@
+{
+  "schema_version": 1,
+  "report_id": "2026-12-17-130500-5e7d46",
+  "started_at": "2026-12-17T13:05:00+08:00",
+  "base_checkpoint_sha256": "ea8941076142adc3dfc503b0e8464057c30423dd5ab061025126a1dc97293fdf",
+  "window": {
+    "start": "2026-12-11T11:00:21+08:00",
+    "end": "2026-12-17T13:05:00+08:00",
+    "search_start": "2026-12-09T11:00:21+08:00"
+  },
+  "sections": {
+    "research": {
+      "status": "complete",
+      "note": "物理 AI 与 LLM 目录分段、主题交叉检索和关键结论核读已完成。cs.RO 与 cs.CL 的最近目录合计 1,228 条，其中主题关键词命中 396 条，另外筛查月目录的边界编号段。至少 13 份研究原文核读了实验、结果或局限段落。"
+    },
+    "open_source": {
+      "status": "complete",
+      "note": "扫描机器人数据卡与框架发布、开放模型与推理栈，读取候选的实际资产入口和许可证。两项框架或配方入选。"
+    },
+    "industry": {
+      "status": "complete",
+      "note": "核查机器人闭环演示、仿真与边缘部署，以及模型上线、推理成本和工具接口的一手来源，收录一项可直接改变 API 接入的事件。"
+    }
+  },
+  "search_log": [
+    {
+      "section": "research",
+      "query": "物理 AI arXiv 日期扫描 12 月 9–14 日",
+      "searched_at": "2026-12-17T13:11:35+08:00",
+      "status": "ok",
+      "urls": [
+        "https://arxiv.org/list/cs.RO/recent?skip=0&show=2000",
+        "https://arxiv.org/list/cs.RO/2026-12?skip=0&show=2000",
+        "https://arxiv.org/list/cs.RO/new?skip=0&show=2000"
+      ],
+      "note": "最近目录用 show=2000 一页取全。公告批次 10 日 107 条/命中 26，11 日 94/24，14 日 90/17。月目录额外扫 2612.13500–16300 的 157 条标题，命中 42 条，范围与最近目录可重叠，不能当作按日期的精确返回数。对边界候选读取提交历史。new 页核对新增和交叉列出。"
+    },
+    {
+      "section": "research",
+      "query": "物理 AI arXiv 日期扫描 12 月 15–17 日",
+      "searched_at": "2026-12-17T13:11:35+08:00",
+      "status": "ok",
+      "urls": [
+        "https://arxiv.org/list/cs.RO/recent?skip=0&show=2000",
+        "https://arxiv.org/list/cs.RO/new?skip=0&show=2000"
+      ],
+      "note": "最近目录 12 月公告批次 15 日 190/62，16 日 110/35。截至北京时间 17 日 13:05 逐项核对入选原始日期。目录为公告日，可能包含交叉列出和替换。"
+    },
+    {
+      "section": "research",
+      "query": "LLM arXiv 日期扫描 12 月 9–14 日",
+      "searched_at": "2026-12-17T13:11:35+08:00",
+      "status": "ok",
+      "urls": [
+        "https://arxiv.org/list/cs.CL/recent?skip=0&show=2000",
+        "https://arxiv.org/list/cs.CL/2026-12?skip=0&show=2000",
+        "https://arxiv.org/list/cs.CL/new?skip=0&show=2000"
+      ],
+      "note": "最近目录用 show=2000 一页取全。公告批次 10 日 97 条/命中 25，11 日 101/39，14 日 112/42。月目录额外扫 2612.13500–16300 的 154 条标题，命中 41 条，范围与最近目录可重叠，不能当作按日期的精确返回数。对边界候选读取提交历史。new 页核对新增和交叉列出。"
+    },
+    {
+      "section": "research",
+      "query": "LLM arXiv 日期扫描 12 月 15–17 日",
+      "searched_at": "2026-12-17T13:11:35+08:00",
+      "status": "ok",
+      "urls": [
+        "https://arxiv.org/list/cs.CL/recent?skip=0&show=2000",
+        "https://arxiv.org/list/cs.CL/new?skip=0&show=2000"
+      ],
+      "note": "最近目录 12 月公告批次 15 日 204/79，16 日 123/47。截至北京时间 17 日 13:05 逐项核对入选原始日期。目录为公告日，可能包含交叉列出和替换。"
+    },
+    {
+      "section": "research",
+      "query": "12 月 9 日 arXiv Advanced Search 提交日期查询",
+      "searched_at": "2026-12-17T13:11:35+08:00",
+      "status": "failed",
+      "urls": [
+        "https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=cs.RO&terms-0-field=classification&date-year=&date-filter_by=date_range&date-from_date=2026-12-09&date-to_date=2026-12-09&date-date_type=submitted_date&abstracts=hide&size=200&order=-date",
+        "https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=cs.CL&terms-0-field=classification&date-year=&date-filter_by=date_range&date-from_date=2026-12-09&date-to_date=2026-12-09&date-date_type=submitted_date&abstracts=hide&size=200&order=-date"
+      ],
+      "note": "两类 Advanced Search 均返回读取错误，已通过月目录编号段、最近目录和具体候选提交历史补查。"
+    },
+    {
+      "section": "research",
+      "query": "物理 AI 交叉检索 12 月 9–17 日，residual RL、peg insertion、失败恢复、灵巧接触、WAM、仿真合成数据、部署延迟和中文具身检索",
+      "searched_at": "2026-12-17T13:11:35+08:00",
+      "status": "ok",
+      "urls": [
+        "https://arxiv.org/list/cs.CV/recent",
+        "https://arxiv.org/list/cs.LG/recent",
+        "https://arxiv.org/list/cs.AI/recent",
+        "https://openreview.net/",
+        "https://arxiv.org/abs/2612.17748",
+        "https://arxiv.org/html/2612.18985v1",
+        "https://arxiv.org/html/2612.20185v1",
+        "https://arxiv.org/html/2612.14423v1",
+        "https://arxiv.org/html/2612.25144v1",
+        "https://arxiv.org/html/2612.24864v1",
+        "https://arxiv.org/html/2612.24602v1"
+      ],
+      "note": "补分类入口与 OpenReview 会议发现渠道。用 NetVLA 核对边界日，用 Echo-RoboWorld 查动作可控视频，用 SAID、NablaEngine、PokeBot、ExTra、Under Pressure 核对主实验或限制，比较真机与仿真证据。"
+    },
+    {
+      "section": "research",
+      "query": "LLM 交叉检索 12 月 9–17 日，预训练、后训练、test-time compute、工具、Agent、评测、多模态、开放权重、推理成本与量化",
+      "searched_at": "2026-12-17T13:11:35+08:00",
+      "status": "ok",
+      "urls": [
+        "https://arxiv.org/list/cs.AI/recent",
+        "https://arxiv.org/list/cs.LG/recent",
+        "https://arxiv.org/list/cs.CV/recent",
+        "https://arxiv.org/list/cs.DC/recent",
+        "https://monologg.kr/nlp-arxiv-daily/archive/2026-12/llm-agent/",
+        "https://monologg.kr/nlp-arxiv-daily/archive/2026-12/multimodal-llm/",
+        "https://arxiv.org/html/2612.14880v1",
+        "https://arxiv.org/html/2612.23406v1",
+        "https://arxiv.org/html/2612.24511v1",
+        "https://arxiv.org/html/2612.23508v1",
+        "https://arxiv.org/html/2612.23467v1"
+      ],
+      "note": "分别查了 12 月 9–10、11–13、14–17 日的目录或主题索引，读 Alfa 1、PhysAgentGym、Less Is More、TRIAL、FalseLead 的原文；发现索引用于提名，编号与日期回到 arXiv 版本历史。"
+    },
+    {
+      "section": "research",
+      "query": "固定博客 physical-intelligence",
+      "searched_at": "2026-12-17T13:11:35+08:00",
+      "status": "ok",
+      "urls": [
+        "https://www.pi.website/research",
+        "https://www.pi.website/",
+        "https://www.pi.website/blog/pi1"
+      ],
+      "note": "Research 入口条目无日期，从首页核对并核读 12 月 16 日 π₁。"
+    },
+    {
+      "section": "research",
+      "query": "固定博客 nvidia-srl",
+      "searched_at": "2026-12-17T13:11:35+08:00",
+      "status": "ok",
+      "urls": [
+        "https://research.nvidia.com/labs/srl/tag/robotics/",
+        "https://research.nvidia.com/labs/srl/projects/astranomy/"
+      ],
+      "note": "查看 Robotics 标签并从原文核对顶部 Astranomy 为 10 月 14 日，其后的有日期文章早于重查窗口。"
+    },
+    {
+      "section": "industry",
+      "query": "固定博客 nvidia-technical-blog",
+      "searched_at": "2026-12-17T13:11:35+08:00",
+      "status": "ok",
+      "urls": [
+        "https://developer.nvidia.com/blog/",
+        "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/",
+        "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+        "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/"
+      ],
+      "note": "查 12 月 11–16 日近期发布，打开 Jetson 部署、Nemotron 3.5 Decision 和 TensorRT-LLM 的 MLPerf 技术文章。"
+    },
+    {
+      "section": "industry",
+      "query": "固定博客 deepmind",
+      "searched_at": "2026-12-17T13:11:35+08:00",
+      "status": "ok",
+      "urls": [
+        "https://deepmind.google/blog/",
+        "https://blog.google/intl/en-au/products/explore-get-answers/the-new-gemini-agent-australia/",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+      ],
+      "note": "查看 12 月 Gemini Live、Decision 2、科研和模型入口，打开 Gemini Live 原文和澳洲 Gemini agent 上线页面。"
+    },
+    {
+      "section": "research",
+      "query": "固定博客 flexion",
+      "searched_at": "2026-12-17T13:11:35+08:00",
+      "status": "ok",
+      "urls": [
+        "https://flexion.ai/news",
+        "https://flexion.ai/news/fuse-a-new-post-training-paradigm-for-robot-learning"
+      ],
+      "note": "最新 FUSE 原文日期 12 月 3 日，12 月 11 日的个人笔记为二次分析。"
+    },
+    {
+      "section": "open_source",
+      "query": "固定博客 lerobot-articles",
+      "searched_at": "2026-12-17T13:11:35+08:00",
+      "status": "ok",
+      "urls": [
+        "https://huggingface.co/lerobot",
+        "https://huggingface.co/blog",
+        "https://huggingface.co/blog/lerobot/lerobot-release-v070",
+        "https://huggingface.co/docs/lerobot/main/index"
+      ],
+      "note": "查官方组织并按博客作者补查，v0.7.0 博客日期 11 月 5 日。"
+    },
+    {
+      "section": "research",
+      "query": "固定博客 openai-research",
+      "searched_at": "2026-12-17T13:11:35+08:00",
+      "status": "ok",
+      "urls": [
+        "https://openai.com/research/",
+        "https://openai.com/news/",
+        "https://openai.com/index/introducing-gpt-6-3-astra/"
+      ],
+      "note": "查研究和发布索引，打开 Astra 发布与评测条件。"
+    },
+    {
+      "section": "research",
+      "query": "固定博客 anthropic-research",
+      "searched_at": "2026-12-17T13:11:35+08:00",
+      "status": "ok",
+      "urls": [
+        "https://www.anthropic.com/research",
+        "https://www.anthropic.com/institute/scaling-agents"
+      ],
+      "note": "12 月 15 日 Scaling Agents 原文读到企业观察与受控规模实验，成本控制缺口另记。"
+    },
+    {
+      "section": "research",
+      "query": "固定博客 anthropic-engineering",
+      "searched_at": "2026-12-17T13:11:35+08:00",
+      "status": "ok",
+      "urls": [
+        "https://www.anthropic.com/engineering"
+      ],
+      "note": "最新突出技术文为 11 月 25 日 Messages API 迁移，查期内无决定性工程更新。"
+    },
+    {
+      "section": "open_source",
+      "query": "固定博客 huggingface-blog",
+      "searched_at": "2026-12-17T13:11:35+08:00",
+      "status": "ok",
+      "urls": [
+        "https://huggingface.co/blog",
+        "https://huggingface.co/blog/tokenizers-v1-release",
+        "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
+      ],
+      "note": "查 12 月 15–16 日发布，核读 HF Tokenizers 与 Ash 真机案例。"
+    },
+    {
+      "section": "open_source",
+      "query": "固定博客 vllm-blog",
+      "searched_at": "2026-12-17T13:11:35+08:00",
+      "status": "ok",
+      "urls": [
+        "https://vllm.ai/blog",
+        "https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x",
+        "https://vllm.ai/blog/2026-12-15-when-the-trace-blamed-all-reduce",
+        "https://vllm.ai/blog/2026-12-15-zero-mismatch-gpu-atlas950-deepseek-v41",
+        "https://vllm.ai/blog/2026-12-12-cov-eplb-expert-load-balancing"
+      ],
+      "note": "打开 MI355X、多卡 trace、跨硬件 rollout 等价与 Cov-EPLB，分别看全栈条件和组件范围。"
+    },
+    {
+      "section": "open_source",
+      "query": "固定博客 qwen-blog",
+      "searched_at": "2026-12-17T13:11:35+08:00",
+      "status": "failed",
+      "urls": [
+        "https://qwen.ai/blog"
+      ],
+      "note": "入口没有可读行，按配置改查官方 Hugging Face 组织。"
+    },
+    {
+      "section": "open_source",
+      "query": "固定博客 qwen-blog 官方备用入口",
+      "searched_at": "2026-12-17T13:11:35+08:00",
+      "status": "ok",
+      "urls": [
+        "https://huggingface.co/Qwen"
+      ],
+      "note": "查看 Qwen4、FP8 等模型更新，未以模型更新时间替代首次发布日期。"
+    },
+    {
+      "section": "research",
+      "query": "固定博客 lixin-xu",
+      "searched_at": "2026-12-17T13:11:35+08:00",
+      "status": "ok",
+      "urls": [
+        "https://davidlxu.github.io/year-archive/",
+        "https://davidlxu.github.io/posts/2026/12/said-paper-notes/",
+        "https://davidlxu.github.io/posts/2026/12/nablaengine-paper-notes/"
+      ],
+      "note": "发现用途。扫 12 月 11–16 日条目，打开 SAID 和 NablaEngine 笔记，实验回论文。"
+    },
+    {
+      "section": "research",
+      "query": "固定博客 one-n-robotics",
+      "searched_at": "2026-12-17T13:11:35+08:00",
+      "status": "ok",
+      "urls": [
+        "https://1nrobotics.com/blog.html",
+        "https://1nrobotics.com/posts/bevformer-uniad-pi3x-compass-one-year-roadmap.html"
+      ],
+      "note": "发现用途。检查导航、控制、数据和世界动作模型栏目，查阅持久导航比较分析。"
+    },
+    {
+      "section": "research",
+      "query": "固定博客 matt-strong-digest",
+      "searched_at": "2026-12-17T13:11:35+08:00",
+      "status": "ok",
+      "urls": [
+        "https://peasant98.github.io/digest/"
+      ],
+      "note": "发现用途。核对 12 月 15–16 日分主题条目，包括 CROSS 2、EnvDex 与 RoboPRM。"
+    },
+    {
+      "section": "open_source",
+      "query": "物理 AI 开源与数据 12 月 9–17 日，仿真、合成资产、真机数据、机器人框架",
+      "searched_at": "2026-12-17T13:11:35+08:00",
+      "status": "ok",
+      "urls": [
+        "https://github.com/Physical-Intelligence/openpi",
+        "https://github.com/huggingface/lerobot/releases",
+        "https://huggingface.co/datasets?task_categories=robotics",
+        "https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K",
+        "https://huggingface.co/datasets/fpvlabs/ego-atlas",
+        "https://huggingface.co/datasets/UBTECH-Robotics/challenge2026_dataset",
+        "https://github.com/curryabalone/PokeBot-Code",
+        "https://github.com/hanyangclarence/intent-driven-shared-autonomy",
+        "https://github.com/sailab-ai/NablaEngine"
+      ],
+      "note": "按数据卡访问、版本、许可和真机控制用途核查。USDCraft 许可 Apache-2.0，ego-atlas 卡片标注 CC BY 4.0 且访问需申请。项目仓库逐一查看，未运行训练或下载受控数据。"
+    },
+    {
+      "section": "open_source",
+      "query": "LLM 开源与推理部署 12 月 9–17 日，开放权重、推理框架、量化、延迟",
+      "searched_at": "2026-12-17T13:11:35+08:00",
+      "status": "ok",
+      "urls": [
+        "https://github.com/vllm-project/vllm/releases",
+        "https://github.com/sgl-project/sglang/releases",
+        "https://github.com/huggingface/tokenizers/releases/tag/v1.0.0",
+        "https://pypi.org/project/tokenizers/1.0.0/",
+        "https://github.com/SemiAnalysisAI/InferenceX/pull/5313",
+        "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
+      ],
+      "note": "沿发布页追查实际安装包、上游配置、日志和模型卡，对比发布时间及可用性。"
+    },
+    {
+      "section": "industry",
+      "query": "物理 AI 行业 12 月 9–17 日，工业试点、真机边缘计算、Isaac 与仿真、合成数据",
+      "searched_at": "2026-12-17T13:11:35+08:00",
+      "status": "ok",
+      "urls": [
+        "https://www.youtube.com/watch?v=lKEU4cPfdQc",
+        "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/",
+        "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
+      ],
+      "note": "中英文检索后回发布者，核对 Walker S3 为演练及 Jetson/Ash 部署演示所提供的证据。未核实新的量产闭环指标。"
+    },
+    {
+      "section": "industry",
+      "query": "LLM 行业 12 月 9–17 日，模型、Agent、推理基础设施、开发接口和正式发布",
+      "searched_at": "2026-12-17T13:11:35+08:00",
+      "status": "ok",
+      "urls": [
+        "https://openai.com/news/",
+        "https://www.anthropic.com/news",
+        "https://microsoft.ai/",
+        "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "https://deploymentsafety.openai.com/gpt-6-3-astra",
+        "https://blog.google/intl/en-au/products/explore-get-answers/the-new-gemini-agent-australia/"
+      ],
+      "note": "核对正式上线和能力边界，Astra 收录，区域性 Gemini 发布作为观察项。Microsoft 的 MAI Code 候选为 11 月公告，与历史索引去重。"
+    },
+    {
+      "section": "research",
+      "query": "社区检索 X 站内，机器人/VLA 与 vLLM/LLM 两组 latest",
+      "searched_at": "2026-12-17T13:11:35+08:00",
+      "status": "failed",
+      "urls": [
+        "https://x.com/search?q=%28robotics%20OR%20VLA%29%20since%3A2026-12-10%20until%3A2026-12-18&f=live",
+        "https://x.com/search?q=%28vLLM%20OR%20LLM%29%20since%3A2026-12-10%20until%3A2026-12-18&f=live"
+      ],
+      "note": "两组查询均返回内部读取错误。页面没有提供可确认的登录提示。"
+    },
+    {
+      "section": "research",
+      "query": "社区检索 X 公开索引，12 月 10–17 日日期限定",
+      "searched_at": "2026-12-17T13:11:35+08:00",
+      "status": "ok",
+      "urls": [
+        "https://hanyangclarence.github.io/said/"
+      ],
+      "note": "查询机器人 VLA、SAID、FUSE、DexWAC、NablaEngine 和 LLM 的 scaling agents、vLLM、Astra 等。公开索引主要返回 Reddit、博客及旁支，没有可核验的窗口内 X 原帖与回复配对。作者项目页补得一条 SAID 原帖入口。"
+    },
+    {
+      "section": "research",
+      "query": "社区检索 X 作者提供的 SAID 原帖",
+      "searched_at": "2026-12-17T13:11:35+08:00",
+      "status": "failed",
+      "urls": [
+        "https://x.com/HanYangDSCH/status/2132845806172414366"
+      ],
+      "note": "从项目页 Post 链接追查，访问错误，互动与回复不可读，原帖正文未用于事实判断。"
+    },
+    {
+      "section": "research",
+      "query": "社区检索 Reddit、ROS Discourse 原帖与回复",
+      "searched_at": "2026-12-17T13:11:35+08:00",
+      "status": "ok",
+      "urls": [
+        "https://www.reddit.com/r/robotics/top/?t=week",
+        "https://www.reddit.com/r/LocalLLaMA/top/?t=week",
+        "https://discourse.openrobotics.org/latest",
+        "https://www.reddit.com/r/robotics/new/",
+        "https://www.reddit.com/r/robotics/comments/1yl39cf/training_acts/",
+        "https://www.reddit.com/r/LocalLLaMA/comments/1yifaq5/i_removed_qwen435b_41_gb_lookup_table_for_under/",
+        "https://www.reddit.com/r/LocalLLaMA/comments/1yhierz/what_local_models_do_you_currently_use_december/",
+        "https://www.reddit.com/r/LocalLLaMA/comments/1ymd9nz/hugging_face_tokenizers_v1_330x_faster/",
+        "https://discourse.openrobotics.org/t/a-small-deterministic-gate-between-the-planner-and-the-wheels-ros-2-jazzy-node-simulation-and-ci-only/59400",
+        "https://discourse.openrobotics.org/t/so101-hybrid-manipulation-so-101-on-ros-2-jazzy-with-a-c-ros2-control-interface-moveit-2-and-aruco-cube-pick-place-stacking/60940",
+        "https://huggingface.co/datasets/CreaturesDigital/Seedcake-evaluation-sample"
+      ],
+      "note": "窗口 12 月 10 日 13:05 至 17 日 13:05 北京时间。r/robotics 周榜缓存较旧，补查最新页与公开索引。r/LocalLLaMA 查分词、Qwen4 查表和本地推理原帖。ROS 读 SO-101 帖与监督节点近期回复，互动来自列表快照。 r/robotics 原帖回复链接到 Seedcake 样本，已核卡片的评测用途许可。"
+    },
+    {
+      "section": "research",
+      "query": "社区检索研究和工程博客",
+      "searched_at": "2026-12-17T13:11:35+08:00",
+      "status": "ok",
+      "urls": [
+        "https://vllm.ai/blog/2026-12-15-when-the-trace-blamed-all-reduce",
+        "https://www.anthropic.com/institute/scaling-agents",
+        "https://davidlxu.github.io/year-archive/"
+      ],
+      "note": "按同一七天窗口核对研究原文、工程复盘和个人笔记的日期，对博客作者自述与独立回复分别描述。"
+    }
+  ],
+  "items": [
+    {
+      "id": "pi1",
+      "work_id": "org:physical-intelligence/pi1",
+      "event_id": "technical-report-2026-12-16",
+      "section": "research",
+      "title": "π₁ Action-native pre-training",
+      "published_at": "2026-12-16",
+      "date_source": "https://www.pi.website/blog/pi1",
+      "change_summary": "发布动作原生预训练技术报告和大规模真机评测。",
+      "late_discovery": false,
+      "late_reason": "",
+      "sources": [
+        {
+          "url": "https://www.pi.website/blog/pi1",
+          "accessed_at": "2026-12-17T13:11:35+08:00",
+          "kind": "primary",
+          "evidence_level": "official_announcement",
+          "claims": [
+            {
+              "claim": "发布于 12 月 16 日。全部参评模型合计 300 多条指令、超一万回合和 600 小时评估。",
+              "locator": "Published；评测概述"
+            }
+          ]
+        },
+        {
+          "url": "https://www.pi.website/download/pi1.pdf#page=1",
+          "accessed_at": "2026-12-17T13:11:35+08:00",
+          "kind": "primary",
+          "evidence_level": "full_text",
+          "claims": [
+            {
+              "claim": "联合训练连续动作与视觉语言等模态，π₁ 相对 π₀.₇ 约从 10 增至 30 次成功/小时，50% 进展跨度约从 0.5 增至 7 分钟。",
+              "locator": "摘要、图 1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extra",
+      "work_id": "arxiv:2612.24864",
+      "event_id": "v1",
+      "section": "research",
+      "title": "ExTra: Camera is All You Need",
+      "published_at": "2026-12-15T16:49:49Z",
+      "date_source": "https://arxiv.org/html/2612.24864v1",
+      "change_summary": "首次报告柔顺位置控制下的 VLA 运动分解与力矩估计残差。",
+      "late_discovery": false,
+      "late_reason": "",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.24864v1",
+          "accessed_at": "2026-12-17T13:11:35+08:00",
+          "kind": "primary",
+          "evidence_level": "full_text",
+          "claims": [
+            {
+              "claim": "KUKA 四任务中 π₀.₅ 为 32/80 对 68/80，UR5e 两任务为 17/40 对 33/40。",
+              "locator": "表 1"
+            },
+            {
+              "claim": "同一基础模型比较估计与测量力矩，三项单臂任务分别 83.3% 和 78.3%。未评估新任务或单残差跨机器人迁移。",
+              "locator": "表 4、局限"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "under-pressure",
+      "work_id": "arxiv:2612.24602",
+      "event_id": "v1",
+      "section": "research",
+      "title": "Under Pressure: Learned rewards in real-world robot RL",
+      "published_at": "2026-12-15T14:51:22Z",
+      "date_source": "https://arxiv.org/html/2612.24602v1",
+      "change_summary": "首次公布三个真机任务的进度奖励压力扫描及离线筛选对照。",
+      "late_discovery": false,
+      "late_reason": "",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.24602v1",
+          "accessed_at": "2026-12-17T13:11:35+08:00",
+          "kind": "primary",
+          "evidence_level": "full_text",
+          "claims": [
+            {
+              "claim": "三个任务可接受网格上界为 3、0.5、0.3，对应到达参考表现的中位时间下降约 31%、32%、17%。离线规则留住 10 个可接受设置，并保留 3 个在线不达标设置。",
+              "locator": "§4，图 4–5"
+            },
+            {
+              "claim": "特权奖励诊断展示广泛、部分与按指标恢复的区别，按三个配对运行报告波动。",
+              "locator": "图 6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trial",
+      "work_id": "arxiv:2612.23508",
+      "event_id": "v1",
+      "section": "research",
+      "title": "TRIAL: Training LLM agents to recover from tool-response interruptions",
+      "published_at": "2026-12-15T00:49:13Z",
+      "date_source": "https://arxiv.org/html/2612.23508v1",
+      "change_summary": "首次公布从共享故障历史采样恢复后缀的后训练方法及跨三个模型规模的对照。",
+      "late_discovery": false,
+      "late_reason": "",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.23508v1",
+          "accessed_at": "2026-12-17T13:11:35+08:00",
+          "kind": "primary",
+          "evidence_level": "full_text",
+          "claims": [
+            {
+              "claim": "固定每题 rollout 数，TRIAL 混合干净与受扰动轨迹，GRPO 使用干净轨迹，均关闭 thinking，使用 seed 42。",
+              "locator": "§3、§4.1"
+            },
+            {
+              "claim": "4B 五指标平均 49.0% 至 52.3%，ToolMaze 扰动后任务完成率 19.6% 至 25.9%。",
+              "locator": "表 2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "falselead",
+      "work_id": "arxiv:2612.23467",
+      "event_id": "v1",
+      "section": "research",
+      "title": "FalseLead: Auditing Research Records for Reliable AI Self-Improvement",
+      "published_at": "2026-12-14T23:55:22Z",
+      "date_source": "https://arxiv.org/html/2612.23467v1",
+      "change_summary": "发布基于真实训练项目记录的 33 项审计基准及多次审计覆盖。",
+      "late_discovery": false,
+      "late_reason": "",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.23467v1",
+          "accessed_at": "2026-12-17T13:11:35+08:00",
+          "kind": "primary",
+          "evidence_level": "full_text",
+          "claims": [
+            {
+              "claim": "六组主要受测设置中，Opus 单轮均值 38.9%，同系统三轮并集 53.7%，六组共 18 轮并集 84.6%。",
+              "locator": "§3、表 3 与图 6"
+            },
+            {
+              "claim": "裁判换为 Astra 后 Opus 召回约 39.0%。Astra 对 Fable 的领先对参考问题来源敏感。",
+              "locator": "§4.3、附录 E"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tokenizers-v1",
+      "work_id": "github:huggingface/tokenizers",
+      "event_id": "v1.0.0",
+      "section": "open_source",
+      "title": "Hugging Face Tokenizers v1.0.0",
+      "published_at": "2026-12-16",
+      "date_source": "https://huggingface.co/blog/tokenizers-v1-release",
+      "change_summary": "发布 v1.0.0、通用 Python 包、基准与编码抽检结果。Git 标签和部分平台构建已于 12 月 15 日出现，发布文章和多平台构建记录为 12 月 16 日。",
+      "late_discovery": false,
+      "late_reason": "",
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/tokenizers-v1-release",
+          "accessed_at": "2026-12-17T13:11:35+08:00",
+          "kind": "primary",
+          "evidence_level": "official_announcement",
+          "claims": [
+            {
+              "claim": "12 月 16 日发布文章。公布 CPU 编解码组件基准和 99.99% token ID 一致抽检，定位少量 BERT 类型差异。",
+              "locator": "发布日期、Faster、Correct 与附录"
+            }
+          ]
+        },
+        {
+          "url": "https://github.com/huggingface/tokenizers/releases/tag/v1.0.0",
+          "accessed_at": "2026-12-17T13:11:35+08:00",
+          "kind": "primary",
+          "evidence_level": "repository",
+          "claims": [
+            {
+              "claim": "核查标签和源代码发布。",
+              "locator": "Release v1.0.0"
+            }
+          ]
+        },
+        {
+          "url": "https://pypi.org/project/tokenizers/1.0.0/",
+          "accessed_at": "2026-12-17T13:11:35+08:00",
+          "kind": "primary",
+          "evidence_level": "repository",
+          "claims": [
+            {
+              "claim": "核查 1.0.0 安装包和 API。",
+              "locator": "Project description 与下载入口"
+            }
+          ]
+        },
+        {
+          "url": "https://github.com/huggingface/tokenizers/blob/v1.0.0/LICENSE",
+          "accessed_at": "2026-12-17T13:11:35+08:00",
+          "kind": "primary",
+          "evidence_level": "repository",
+          "claims": [
+            {
+              "claim": "v1.0.0 标签许可 Apache-2.0。",
+              "locator": "LICENSE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vllm-kimi-mi355x",
+      "work_id": "github:vllm-project/vllm",
+      "event_id": "kimi-k31-pro-mi355x-di-2026-12-16",
+      "section": "open_source",
+      "title": "vLLM Kimi K3.1 Pro MI355X multi-node recipe",
+      "published_at": "2026-12-16",
+      "date_source": "https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x",
+      "change_summary": "首次公布同型号单节点对照的多节点配方与 AgentX 日志。",
+      "late_discovery": false,
+      "late_reason": "",
+      "sources": [
+        {
+          "url": "https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x",
+          "accessed_at": "2026-12-17T13:11:35+08:00",
+          "kind": "primary",
+          "evidence_level": "full_text",
+          "claims": [
+            {
+              "claim": "相对单节点每 GPU 吞吐提升 21.9%–48.4%，明确并发点、单次运行、合成接受率、缓存 token 和时价口径。",
+              "locator": "图 1、表 1、Reproducibility、Benchmark scope"
+            }
+          ]
+        },
+        {
+          "url": "https://github.com/vllm-project/vllm/blob/main/recipes/models/moonshotai/Kimi-K3.1-Pro.yaml",
+          "accessed_at": "2026-12-17T13:11:35+08:00",
+          "kind": "primary",
+          "evidence_level": "repository",
+          "claims": [
+            {
+              "claim": "公开 MI355X 部署配置入口。",
+              "locator": "配方文件"
+            }
+          ]
+        },
+        {
+          "url": "https://github.com/SemiAnalysisAI/InferenceX/pull/5313",
+          "accessed_at": "2026-12-17T13:11:35+08:00",
+          "kind": "primary",
+          "evidence_level": "repository",
+          "claims": [
+            {
+              "claim": "公开 AgentX 多节点配置与结果记录。",
+              "locator": "PR #5313"
+            }
+          ]
+        },
+        {
+          "url": "https://github.com/vllm-project/vllm/blob/main/LICENSE",
+          "accessed_at": "2026-12-17T13:11:35+08:00",
+          "kind": "primary",
+          "evidence_level": "repository",
+          "claims": [
+            {
+              "claim": "vLLM 框架许可为 Apache-2.0。",
+              "locator": "LICENSE"
+            }
+          ]
+        },
+        {
+          "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+          "accessed_at": "2026-12-17T13:11:35+08:00",
+          "kind": "primary",
+          "evidence_level": "data_card",
+          "claims": [
+            {
+              "claim": "权重许可标注 kimi-k3.1-pro。",
+              "locator": "License metadata"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gpt63-astra",
+      "work_id": "org:openai/gpt-6.3-astra",
+      "event_id": "launch-2026-12-11",
+      "section": "industry",
+      "title": "OpenAI GPT-6.3 Astra",
+      "published_at": "2026-12-11",
+      "date_source": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "change_summary": "发布 GPT-6.3 Astra，音视频理解进入开发 API，并公布 persistent 模式。",
+      "late_discovery": false,
+      "late_reason": "",
+      "sources": [
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "accessed_at": "2026-12-17T13:11:35+08:00",
+          "kind": "primary",
+          "evidence_level": "official_announcement",
+          "claims": [
+            {
+              "claim": "核对推出范围、音视频 Responses / Agents API 与 API 标准价格。每题最多 24 小时的内部数学评测为 78.5%，max effort 为 67.3%。",
+              "locator": "Availability、Persistent mode"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "title": "SAID",
+      "url": "https://arxiv.org/abs/2612.20185",
+      "reason": "观察。作者真机实验从 6/130 至 88/130，行动范围受手型和任务词表限制，等待代码兑现及多操作者对照后复审。"
+    },
+    {
+      "title": "NablaEngine",
+      "url": "https://arxiv.org/abs/2612.14423",
+      "reason": "观察。论文提交在重查区间，仓库先前已有公开迹象。确认本窗口的可用资产增量，或补上接触刚度与同墙钟预算对照后复审。"
+    },
+    {
+      "title": "Echo-RoboWorld",
+      "url": "https://arxiv.org/abs/2612.18985",
+      "reason": "观察。可控视频、动作反事实和作者自建运动指标已核，等待仿真数据对真机策略迁移的同任务对照。"
+    },
+    {
+      "title": "NetVLA",
+      "url": "https://arxiv.org/abs/2612.17748",
+      "reason": "不收录。12 月 10 日 v1 落在重查段，本期优先报告时间窗口内带实质增量的工作。"
+    },
+    {
+      "title": "Alfa 1",
+      "url": "https://arxiv.org/abs/2612.14880",
+      "reason": "不收录。12 月 9 日 v1 落在重查段。同规模西语生成优势来源于小样本自建任务，单个指令微调控制仅提供初步结论。"
+    },
+    {
+      "title": "Less Is More",
+      "url": "https://arxiv.org/abs/2612.24511",
+      "reason": "观察。现有主要材料为两个仓库的开发回顾，补跨任务、同预算的干预对照后复审。"
+    },
+    {
+      "title": "PhysAgentGym",
+      "url": "https://arxiv.org/abs/2612.23406",
+      "reason": "观察。离散的物理验证得分按运动类型报告，等待更清楚的跨环境迁移和独立复现。"
+    },
+    {
+      "title": "PokeBot",
+      "url": "https://arxiv.org/abs/2612.25144",
+      "reason": "观察。有留出接触测试和真机 rollout，待核对 CoRL 早期版与当前版的增量，以及资产与实现的许可和可下载性。"
+    },
+    {
+      "title": "ego-atlas",
+      "url": "https://huggingface.co/datasets/fpvlabs/ego-atlas",
+      "reason": "观察。发布者标注首批 1,000 小时、CC BY 4.0，需申请访问。等待可读样本、切分与机器人下游收益证据。"
+    },
+    {
+      "title": "USDCraft-Daily-10K",
+      "url": "https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K",
+      "reason": "观察。已有公开数据卡和 Apache-2.0 标注，待核实版本时间、可重复场景与下游控制收益。"
+    },
+    {
+      "title": "UBTECH challenge2026_dataset",
+      "url": "https://huggingface.co/datasets/UBTECH-Robotics/challenge2026_dataset",
+      "reason": "观察。查到数据卡和文件入口，首发时间及采集质检和下游用途信息不足。"
+    },
+    {
+      "title": "LeRobot v0.7.0",
+      "url": "https://huggingface.co/blog/lerobot/lerobot-release-v070",
+      "reason": "不收录。发布者博客为 11 月 5 日，窗口外，历史观察已有记录。"
+    },
+    {
+      "title": "Flexion FUSE",
+      "url": "https://flexion.ai/news/fuse-a-new-post-training-paradigm-for-robot-learning",
+      "reason": "不收录。官方原文为 12 月 3 日，窗口内的笔记没有新增实验。"
+    },
+    {
+      "title": "Evidence from scaling agents at Anthropic",
+      "url": "https://www.anthropic.com/institute/scaling-agents",
+      "reason": "观察。20 与 5 Agent 在 3 小时耗时下的训练步提速不同，总代理计算预算显著不同。待同总算力或可计价对照。"
+    },
+    {
+      "title": "Gemini agent Australia rollout",
+      "url": "https://blog.google/intl/en-au/products/explore-get-answers/the-new-gemini-agent-australia/",
+      "reason": "不收录。已核区域上线，暂缺针对研发接口或可复现实验的实质增量。"
+    },
+    {
+      "title": "UBTECH Walker S3 rescue drill",
+      "url": "https://www.youtube.com/watch?v=lKEU4cPfdQc",
+      "reason": "不收录。发布方展示演练，未披露实际运行可靠性与人工干预口径。"
+    },
+    {
+      "title": "Ash on Jetson",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "reason": "观察。原文显示小型硬件真机演示，补充重复闭环评测、端到端延迟和可核查代码资产后复审。"
+    },
+    {
+      "title": "Seedcake evaluation sample",
+      "url": "https://huggingface.co/datasets/CreaturesDigital/Seedcake-evaluation-sample",
+      "reason": "观察。作者已公开柔性物体操作评测样本。样本许可限评测，训练需额外授权，等待独立仿真到真机验证。"
+    }
+  ],
+  "completed_at": "2026-12-17T13:17:38+08:00",
+  "report_sha256": "fb15ec042db8e8870ec37e73e4e7889cdb6044b606394945b6c1bab5cd8cacb0"
+}

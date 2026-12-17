@@ -83,6 +83,20 @@ class ReportStateTests(unittest.TestCase):
         self.assertEqual(len(index["items"]), 2)
         self.assertEqual(body, (self.root / "reports" / (first + ".md")).read_bytes())
 
+    def test_research_heading_can_change_between_reports(self):
+        app.finalize(self.root, self.draft())
+        second = self.draft("2026-11-18T10:00:00+08:00", event="v2")
+        body = second / "report.md"
+        original = body.read_text(encoding="utf-8")
+        both = original.replace("## 具身学术研究", "## 具身学术研究\n\n## 学术研究")
+        body.write_text(both, encoding="utf-8")
+        with self.assertRaisesRegex(app.Invalid, "missing/duplicate section: 学术研究"):
+            app.candidate(self.root, second)
+        body.write_text(original.replace("## 具身学术研究", "## 学术研究"), encoding="utf-8")
+        app.finalize(self.root, second)
+        checkpoint, _ = app.validate(self.root)
+        self.assertEqual(len(checkpoint["reports"]), 2)
+
     def test_complete_search_with_no_new_items_is_valid(self):
         app.finalize(self.root, self.draft(empty=True))
         self.assertEqual(app.validate(self.root)[1]["items"], [])
